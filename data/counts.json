@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T18:32:29Z",
- "goods_total": 1295000,
+ "generated_at": "2026-12-22T20:31:46Z",
+ "goods_total": 1297000,
  "goods_goal": 1000000,
- "ads_total": 323850,
+ "ads_total": 324350,
  "manifest": "pixel-manifest.json",
- "manifest_sha256": "6d8a1822ea17b68b885162308c6ed9db76ce6e6bc62c87802e830464c1646ddc"
+ "manifest_sha256": "f5208ef0b64cdc9801ad36df73a5cc831781cf9e6ab604e4d57ad7134bb2aa09"
 }
